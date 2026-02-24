@@ -1,0 +1,23 @@
+body{
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(50, 50, 50);
+}
+
+
+div{
+    padding: 1px;
+    margin-top: 1.5em;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+}
+
+img {
+    height: 170px;
+}
+
+h1{
+    color: white;
+    font: bold 1.5em Verdana ;
+}

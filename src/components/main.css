@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+}
+
+p{
+    color: white;
+    font: normal 0.8em Sans-serif ;
+}
+
+input{
+    width: 100%;
+    border: none;
+    padding: 10px;
+    display: block;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+button{
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 10px;
+    color: white;
+    background-color: #119BE9;
+    transition: ease 0.2s;
+}
+
+main{
+    justify-self: center;
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+button:hover{
+    transform: scale(1.01);
+    transition: ease 0.3s;
+}
+
+button:active{
+    transform: scale(1);
+    background-color: rgb(74, 73, 73);
+    transition: background-color 0.1 ease;
+}
+
+div p {
+    font-size: 1em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
