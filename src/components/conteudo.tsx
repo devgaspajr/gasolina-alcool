@@ -15,7 +15,7 @@ export function Main() {
       if (resultado < 0.7) {
         setResultado(`No momento vale mais a pena: Alcool`);
       } else if (resultado >= 0.7) {
-        setResultado(`No momento vale mais a pena: Gasolina`);
+        setResultado(`No momento vale mais a : Gasolina`);
       }
     } else {
       setResultado("Valor não digitado");
